@@ -17,15 +17,10 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | Set up my first repository and learned the clone → commit → push workflow | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | C++ functions that process arrays: searching, min/max, reversing, passing arrays to functions | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab02-functions-arrays) |
+| 1 | C++ Review | Reviewed C++ fundamentals and set up my workflow with Git and GitHub | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab01-review) |
 | 3 | Complexity Analysis | Implemented and timed O(n), O(n²) and O(log n) algorithms to compare growth rates | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | A dynamic array list with automatic resizing: insert, remove, search by index and value | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | A singly linked list with front/back/indexed inserts, delete, and a deep-copy constructor | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list stored inside an array (index links instead of pointers) and recursive functions | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, and a bracket-matching checker built on a stack | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary and interpolation search; hash tables with collision handling | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort, compared on the same inputs | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab09-sorting) |
 
 ---
 
@@ -50,4 +45,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-**Lab 8 – Searching & Hashing.** Building a hash table from scratch showed me how a good hash function and proper collision handling turn an O(n) search into O(1) on average. The hardest part was getting collisions and deletions right without breaking later lookups. Running sequential, binary and interpolation search on the same data made the complexity analysis from Lab 3 feel concrete.
+**Lab 5 – Linked List.** Building a singly linked list from scratch taught me how pointers really work: every insert and delete is just rewiring `next` links. The hardest part was the deep-copy constructor, because a shallow copy makes two lists share the same nodes. After this lab I finally understood why inserting at the front is O(1) in a linked list but O(n) in an array list.
