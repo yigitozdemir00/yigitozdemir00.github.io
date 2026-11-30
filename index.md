@@ -18,9 +18,14 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
 | 1 | C++ Review | Reviewed C++ fundamentals and set up my workflow with Git and GitHub | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab01-review) |
+| 2 | Functions & Arrays | — | — |
 | 3 | Complexity Analysis | Implemented and timed O(n), O(n²) and O(log n) algorithms to compare growth rates | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | A dynamic array list with automatic resizing: insert, remove, search by index and value | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | A singly linked list with front/back/indexed inserts, delete, and a deep-copy constructor | [view](https://github.com/yigitozdemir00/yigitozdemir00.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | — | — |
+| 7 | Stacks & Queues | — | — |
+| 8 | Searching & Hashing | — | — |
+| 9 | Sorting | — | — |
 
 ---
 
